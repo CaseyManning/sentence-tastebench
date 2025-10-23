@@ -1,0 +1,6 @@
+*.json
+*.png
+.env
+
+*.pyc
+.DS_Store
